@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+node_modules/
+.studio/
+/vendor/
+/references/
+/examples/deepseek/
+/tests/deepseek-hair.test.mjs
+.DS_Store
+Thumbs.db

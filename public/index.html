@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>像素角色工坊</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><span class="mark" aria-hidden="true">▦</span><h1>像素角色工坊</h1></header>
+<main><div class="workspace"><section class="editor"><div class="title"><h2 id="name">角色预览</h2><span id="meta"></span></div>
+<div class="stage"><canvas id="canvas" aria-label="当前角色像素画"></canvas></div>
+<div class="views" aria-label="预览方向"><button data-dir="front" aria-pressed="true">正面</button><button data-dir="side" aria-pressed="false">侧面</button><button data-dir="back" aria-pressed="false">背面</button></div>
+<div class="timeline"><div class="title"><h3 id="motionName">动作</h3><output id="clock"></output></div><div class="row"><button id="play" class="accent">播放</button><input aria-label="动作时间" id="time" type="range" min="0" step="0.01" value="0"></div></div>
+<button id="retouch" type="button">编辑当前帧</button>
+</section><aside>
+<details><summary>从聊天客户端操作</summary><p>在已连接的客户端输入“把右腕带改成蓝色，再挥两下手”。修改会同步显示在这里。</p><p>本机 MCP 地址 <code id="mcpUrl"></code></p></details>
+<section><h2>角色调色板</h2><div id="palette"></div></section>
+<section><h2>文件</h2><div class="files"><button id="loadC">载入角色</button><button id="saveC">保存角色</button><button id="loadM">载入动作</button><button id="saveM">保存动作</button><button id="png">导出当前帧 PNG</button></div><input hidden id="file" type="file" accept=".json,application/json"></section>
+<section><h2>用文字编排动作</h2><form id="action"><label for="prompt">动作描述</label><textarea id="prompt" required maxlength="2000" placeholder="抬起右手，挥两下，再放下"></textarea><button class="accent">生成动作</button></form></section>
+<details><summary>用三视图创建角色</summary><form id="create"><div id="uploads"></div><button>生成角色</button></form></details></aside></div><output id="status" role="status"></output></main>
+<dialog id="frameEditor" aria-labelledby="frameTitle">
+  <div class="title"><h2 id="frameTitle">编辑当前帧</h2><button id="frameCancel" type="button">取消</button></div>
+  <div class="frameNav"><button id="framePrev">上一帧</button><output id="frameLabel"></output><button id="frameNext">下一帧</button></div>
+  <div id="frameBoard"><canvas id="frameCanvas" aria-label="单帧像素画布"></canvas></div>
+  <div id="frameColors" aria-label="画笔颜色"></div>
+  <div class="frameActions"><button id="frameErase">擦为透明</button><button id="frameRestore">还原原像素</button><button id="frameUndo">撤销一笔</button><button class="accent" id="frameSave">保存修改</button></div>
+  <output id="frameStatus" role="status"></output>
+</dialog>
+<script src="/pixel-engine.js"></script><script type="module" src="/app.mjs"></script></body></html>

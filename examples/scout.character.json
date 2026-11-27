@@ -1,0 +1,566 @@
+{
+  "version": 1,
+  "name": "巡星员",
+  "size": 32,
+  "palette": {
+    "D": "#223944",
+    "H": "#296273",
+    "L": "#ACE6DA",
+    "S": "#F0DEBD",
+    "T": "#CA8059",
+    "Y": "#FFC544",
+    "G": "#DFAC62"
+  },
+  "paletteLabels": {"Y":"腕带","G":"指示灯"},
+  "parts": [
+    {
+      "id": "body",
+      "label": "躯干",
+      "parent": null,
+      "views": {
+        "front": {
+          "offset": [
+            16,
+            17
+          ],
+          "origin": [
+            5,
+            1
+          ],
+          "z": 5,
+          "rows": [
+            "..DDDDDD..",
+            ".DSSSSSSD.",
+            "DSHHHHSSTD",
+            "DSHGGHSTTD",
+            "DSHHHHSSTD",
+            ".DSSSSSSD.",
+            ".DHHHHHHD.",
+            "..DDDDDD.."
+          ]
+        },
+        "side": {
+          "offset": [
+            16,
+            17
+          ],
+          "origin": [
+            3,
+            1
+          ],
+          "z": 5,
+          "rows": [
+            ".DDDDD.",
+            "DSSSSSD",
+            "DSSTTTD",
+            "DSSTTTD",
+            "DSSTTTD",
+            "DSSSSSD",
+            ".DHHHD.",
+            ".DDDDD."
+          ]
+        },
+        "back": {
+          "offset": [
+            16,
+            17
+          ],
+          "origin": [
+            5,
+            1
+          ],
+          "z": 5,
+          "rows": [
+            "..DDDDDD..",
+            ".DSSSSSSD.",
+            "DSHHHHHSSD",
+            "DSHTTTHSSD",
+            "DSHTTTHSSD",
+            ".DHHHHHHD.",
+            ".DSSSSSSD.",
+            "..DDDDDD.."
+          ]
+        }
+      }
+    },
+    {
+      "id": "leg.R",
+      "label": "右靴",
+      "parent": "body",
+      "views": {
+        "front": {
+          "offset": [
+            -3,
+            6
+          ],
+          "origin": [
+            2,
+            0
+          ],
+          "z": 2,
+          "rows": [
+            ".DDDD.",
+            "DHHHHD",
+            "DHHHHD",
+            "DDDDDD"
+          ]
+        },
+        "side": {
+          "offset": [
+            -1,
+            6
+          ],
+          "origin": [
+            2,
+            0
+          ],
+          "z": 3,
+          "rows": [
+            ".DDD.",
+            "DHHHD",
+            "DHHHD",
+            "DDDDD"
+          ]
+        },
+        "back": {
+          "offset": [
+            3,
+            6
+          ],
+          "origin": [
+            2,
+            0
+          ],
+          "z": 2,
+          "rows": [
+            ".DDDD.",
+            "DHHHHD",
+            "DHHHHD",
+            "DDDDDD"
+          ]
+        }
+      }
+    },
+    {
+      "id": "leg.L",
+      "label": "左靴",
+      "parent": "body",
+      "views": {
+        "front": {
+          "offset": [
+            3,
+            6
+          ],
+          "origin": [
+            2,
+            0
+          ],
+          "z": 2,
+          "rows": [
+            ".DDDD.",
+            "DHHHHD",
+            "DHHHHD",
+            "DDDDDD"
+          ]
+        },
+        "side": {
+          "offset": [
+            1,
+            6
+          ],
+          "origin": [
+            2,
+            0
+          ],
+          "z": 1,
+          "rows": [
+            ".DDD.",
+            "DHHHD",
+            "DHHHD",
+            "DDDDD"
+          ]
+        },
+        "back": {
+          "offset": [
+            -3,
+            6
+          ],
+          "origin": [
+            2,
+            0
+          ],
+          "z": 2,
+          "rows": [
+            ".DDDD.",
+            "DHHHHD",
+            "DHHHHD",
+            "DDDDDD"
+          ]
+        }
+      }
+    },
+    {
+      "id": "helmet",
+      "label": "头盔",
+      "parent": "body",
+      "views": {
+        "front": {
+          "offset": [
+            0,
+            -1
+          ],
+          "origin": [
+            7,
+            10
+          ],
+          "z": 8,
+          "rows": [
+            "....DDDDDD....",
+            "..DDSSSSSSDD..",
+            ".DSSSSSSSSSSD.",
+            "DSSDDDDDDDDSSD",
+            "DSDHLLHHHHHDSD",
+            "DSDHHLHHHGHDSD",
+            "DSDHHHHHHHHDSD",
+            "DSSDHHHHHHDSSD",
+            ".DSSDDDDDDSSD.",
+            "..DDSSSSSSDD..",
+            "....DDDDDD...."
+          ]
+        },
+        "side": {
+          "offset": [
+            0,
+            -1
+          ],
+          "origin": [
+            6,
+            10
+          ],
+          "z": 8,
+          "rows": [
+            "...DDDDDD...",
+            "..DSSSSSSD..",
+            ".DSSSSSSSSD.",
+            "DHHHDDSSSSSD",
+            "DHLLHHDSSSTD",
+            "DHHHHHDSTTTD",
+            "DHHHHHDSTTTD",
+            ".DHHHDSSSSD.",
+            "..DSSSSSSSD.",
+            "...DDSSSDD..",
+            ".....DDD...."
+          ]
+        },
+        "back": {
+          "offset": [
+            0,
+            -1
+          ],
+          "origin": [
+            7,
+            10
+          ],
+          "z": 8,
+          "rows": [
+            "....DDDDDD....",
+            "..DDSSSSSSDD..",
+            ".DSSSSSSSSSSD.",
+            "DSSSSSSSSSSSSD",
+            "DSSSSDDDDSSSSD",
+            "DSSSDTTTTDSSSD",
+            "DSSSDTTTTDSSSD",
+            "DSSSSDDDDSSSSD",
+            ".DSSDDDDDDSSD.",
+            "..DDSSSSSSDD..",
+            "....DDDDDD...."
+          ]
+        }
+      }
+    },
+    {
+      "id": "arm.R",
+      "label": "右上臂",
+      "parent": "body",
+      "views": {
+        "front": {
+          "offset": [
+            -5,
+            1
+          ],
+          "origin": [
+            1,
+            1
+          ],
+          "z": 6,
+          "rows": [
+            ".DD.",
+            "DSSD",
+            "DSSD",
+            ".DD."
+          ]
+        },
+        "side": {
+          "offset": [
+            -1,
+            1
+          ],
+          "origin": [
+            1,
+            1
+          ],
+          "z": 8,
+          "rows": [
+            ".DD.",
+            "DSSD",
+            "DSSD",
+            ".DD."
+          ]
+        },
+        "back": {
+          "offset": [
+            5,
+            1
+          ],
+          "origin": [
+            1,
+            1
+          ],
+          "z": 6,
+          "rows": [
+            ".DD.",
+            "DSSD",
+            "DSSD",
+            ".DD."
+          ]
+        }
+      }
+    },
+    {
+      "id": "hand.R",
+      "label": "右手",
+      "parent": "arm.R",
+      "views": {
+        "front": {
+          "offset": [
+            0,
+            3
+          ],
+          "origin": [
+            1,
+            0
+          ],
+          "z": 7,
+          "rows": [
+            ".DD.",
+            "DTTD",
+            "DTTD",
+            ".DD."
+          ]
+        },
+        "side": {
+          "offset": [
+            0,
+            3
+          ],
+          "origin": [
+            1,
+            0
+          ],
+          "z": 9,
+          "rows": [
+            ".DD.",
+            "DTTD",
+            "DTTD",
+            ".DD."
+          ]
+        },
+        "back": {
+          "offset": [
+            0,
+            3
+          ],
+          "origin": [
+            1,
+            0
+          ],
+          "z": 7,
+          "rows": [
+            ".DD.",
+            "DTTD",
+            "DTTD",
+            ".DD."
+          ]
+        }
+      }
+    },
+    {
+      "id": "arm.L",
+      "label": "左上臂",
+      "parent": "body",
+      "views": {
+        "front": {
+          "offset": [
+            5,
+            1
+          ],
+          "origin": [
+            1,
+            1
+          ],
+          "z": 6,
+          "rows": [
+            ".DD.",
+            "DSSD",
+            "DSSD",
+            ".DD."
+          ]
+        },
+        "side": {
+          "offset": [
+            1,
+            1
+          ],
+          "origin": [
+            1,
+            1
+          ],
+          "z": 1,
+          "rows": [
+            ".DD.",
+            "DSSD",
+            "DSSD",
+            ".DD."
+          ]
+        },
+        "back": {
+          "offset": [
+            -5,
+            1
+          ],
+          "origin": [
+            1,
+            1
+          ],
+          "z": 6,
+          "rows": [
+            ".DD.",
+            "DSSD",
+            "DSSD",
+            ".DD."
+          ]
+        }
+      }
+    },
+    {
+      "id": "hand.L",
+      "label": "左手",
+      "parent": "arm.L",
+      "views": {
+        "front": {
+          "offset": [
+            0,
+            3
+          ],
+          "origin": [
+            1,
+            0
+          ],
+          "z": 7,
+          "rows": [
+            ".DD.",
+            "DTTD",
+            "DTTD",
+            ".DD."
+          ]
+        },
+        "side": {
+          "offset": [
+            0,
+            3
+          ],
+          "origin": [
+            1,
+            0
+          ],
+          "z": 1,
+          "rows": [
+            ".DD.",
+            "DTTD",
+            "DTTD",
+            ".DD."
+          ]
+        },
+        "back": {
+          "offset": [
+            0,
+            3
+          ],
+          "origin": [
+            1,
+            0
+          ],
+          "z": 7,
+          "rows": [
+            ".DD.",
+            "DTTD",
+            "DTTD",
+            ".DD."
+          ]
+        }
+      }
+    },
+    {
+      "id": "band.R",
+      "label": "右腕带",
+      "parent": "hand.R",
+      "views": {
+        "front": {
+          "offset": [
+            0,
+            0
+          ],
+          "origin": [
+            1,
+            0
+          ],
+          "z": 10,
+          "rows": [
+            "YYYY",
+            "YYYY"
+          ]
+        },
+        "side": {
+          "offset": [
+            0,
+            0
+          ],
+          "origin": [
+            1,
+            0
+          ],
+          "z": 10,
+          "rows": [
+            "YYYY",
+            "YYYY"
+          ]
+        },
+        "back": {
+          "offset": [
+            0,
+            0
+          ],
+          "origin": [
+            1,
+            0
+          ],
+          "z": 10,
+          "rows": [
+            "YYYY",
+            "YYYY"
+          ]
+        }
+      }
+    }
+  ]
+}
